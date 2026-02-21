@@ -1,0 +1,1 @@
+{"version":1,"functions":{"/api/attachments/[id]":{},"/api/attachments":{},"/api/comments":{},"/api/comments/[id]":{},"/api/dashboard":{},"/api/tasks/[id]":{},"/api/signup":{},"/api/sections":{},"/api/units/[id]":{},"/api/units":{},"/api/tasks":{},"/api/upload/presigned":{},"/api/users":{},"/api/users/[id]":{}}}
